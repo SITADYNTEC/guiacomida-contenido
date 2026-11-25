@@ -1,0 +1,60 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* P9 · Meme propio en 2 paneles (fondo arena, ilustración en CSS/SVG, sin personajes con derechos) */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--sand)}
+.panel{position:absolute;left:60px;right:60px;height:560px;border-radius:36px;overflow:hidden;border:5px solid var(--ink)}
+.p1{top:60px;background:#fff}
+.p2{top:650px;background:var(--green-soft)}
+.tag{position:absolute;left:34px;top:30px;background:var(--ink);color:#fff;border-radius:999px;padding:10px 26px;font-size:25px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.p2 .tag{background:var(--green)}
+.who{font-size:23px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
+.bub{position:absolute;border-radius:30px 30px 30px 8px;padding:20px 30px;font-size:40px;font-weight:700;background:#ECE5DD;color:var(--ink)}
+.me{border-radius:30px 30px 8px 30px;background:#DCF8C6}
+.cli{left:34px;top:112px}
+.wall{right:34px;top:232px;width:640px;font-size:27px;font-weight:500;line-height:1.3}
+.cap{position:absolute;left:34px;bottom:26px;font-family:'Fraunces';font-weight:700;font-style:italic;font-size:46px;color:var(--clay2);line-height:1}
+.p2 .cap{color:var(--green)}
+.short{right:34px;top:232px}
+.link{display:block;margin-top:12px;background:#fff;border-radius:16px;padding:12px 18px;font-size:27px;font-weight:700;color:var(--green)}
+.link small{display:block;font-size:19px;letter-spacing:.14em;color:var(--ink-soft);font-weight:800}
+.art{position:absolute}
+.foot{position:absolute;left:60px;right:60px;bottom:38px;display:flex;justify-content:space-between;align-items:center;font-size:27px;font-weight:700;color:var(--ink2)}
+.foot .wm{font-size:40px}
+</style></head><body>
+<div class="slide">
+  <div class="panel p1">
+    <div class="tag">Por décima vez hoy</div>
+    <div class="bub cli"><div class="who">Cliente</div>¿Precio?</div>
+    <div class="bub me wall"><div class="who">Tú</div>El de chocolate $380, vainilla $350, tres leches $360. Son para 20 personas. Se piden con 2 días de anticipación. Te mando fotos. ¿Para cuándo lo ocupas? También hay…</div>
+    <svg class="art" style="left:36px;top:280px" width="230" height="230" viewBox="0 0 230 230">
+      <!-- celular saturado de avisos -->
+      <rect x="55" y="20" width="120" height="200" rx="22" fill="#241B12" transform="rotate(-8 115 120)"/>
+      <rect x="66" y="36" width="98" height="166" rx="12" fill="#FBF6EE" transform="rotate(-8 115 120)"/>
+      <circle cx="176" cy="40" r="30" fill="#C75D38"/><text x="176" y="52" text-anchor="middle" font-family="Albert Sans" font-weight="800" font-size="34" fill="#fff">27</text>
+      <path d="M22 70l-16-10M26 104H4M24 138l-16 10" stroke="#C75D38" stroke-width="7" stroke-linecap="round"/>
+      <rect x="82" y="70" width="60" height="14" rx="7" fill="#E9D9B0" transform="rotate(-8 115 120)"/>
+      <rect x="82" y="96" width="74" height="14" rx="7" fill="#E9D9B0" transform="rotate(-8 115 120)"/>
+      <rect x="82" y="122" width="50" height="14" rx="7" fill="#E9D9B0" transform="rotate(-8 115 120)"/>
+    </svg>
+    <div class="cap" style="left:auto;right:34px">…y todavía falta hornear.</div>
+  </div>
+  <div class="panel p2">
+    <div class="tag">Con tu vitrina</div>
+    <div class="bub cli" style="background:#fff"><div class="who">Cliente</div>¿Precio?</div>
+    <div class="bub me short"><div class="who">Tú</div>Te paso mi link
+      <span class="link"><small>EJEMPLO</small>guiacomida.com/tunegocio</span></div>
+    <svg class="art" style="left:70px;top:270px" width="250" height="230" viewBox="0 0 250 230">
+      <!-- concha y cafecito -->
+      <ellipse cx="92" cy="196" rx="86" ry="14" fill="#CFE0D2"/>
+      <path d="M12 180c0-62 36-100 80-100s80 38 80 100z" fill="#E9B878"/>
+      <path d="M22 150c14-44 40-62 70-62s56 18 70 62c-30-14-110-14-140 0z" fill="#FBE9C9"/>
+      <path d="M92 90v52M62 98l10 46M122 98l-10 46M40 116l18 30M144 116l-18 30" stroke="#E9B878" stroke-width="6" stroke-linecap="round"/>
+      <rect x="172" y="120" width="60" height="70" rx="12" fill="#fff" stroke="#241B12" stroke-width="5"/>
+      <path d="M232 138c22 0 22 34 0 34" fill="none" stroke="#241B12" stroke-width="5"/>
+      <path d="M190 106c-8-12 8-16 0-30M212 106c-8-12 8-16 0-30" fill="none" stroke="#3C6B47" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <div class="cap" style="left:auto;right:34px">…y a seguir horneando.</div>
+  </div>
+  <div class="foot"><span>1 mes gratis, sin tarjeta · link en el perfil</span><span class="wm"><i>G</i><b>Guia</b><span>Comida</span></span></div>
+</div>
+</body></html>

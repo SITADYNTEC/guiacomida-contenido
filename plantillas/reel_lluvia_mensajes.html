@@ -1,0 +1,105 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* R6 · Lluvia de notificaciones y silencio cuando llega la vitrina (sin voz, música 105 BPM) */
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--clay)}
+.scene{position:absolute;inset:0;opacity:0}
+.big{position:absolute;left:90px;right:90px;font-family:'Fraunces';font-weight:700;letter-spacing:-.03em;line-height:.98}
+.big span{display:block;opacity:0}
+.big em{font-style:italic}
+.hd{position:absolute;left:90px;right:90px;top:230px;display:flex;justify-content:space-between;align-items:flex-end}
+.hd .lab{font-size:30px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
+.hd .num{font-family:'Fraunces';font-weight:700;font-size:150px;line-height:.8;color:var(--ink)}
+#rain{position:absolute;left:90px;right:90px;top:420px;height:1180px;display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:18px;overflow:hidden;padding:10px 0}
+.n{display:none;flex:none;background:#fff;border-radius:30px;padding:24px 30px;box-shadow:0 10px 24px rgba(36,27,18,.12);align-items:center;gap:24px;transform-origin:center top}
+.n i{flex:none;width:76px;height:76px;border-radius:20px;background:var(--wa);position:relative}
+.n i:after{content:'';position:absolute;left:20px;top:20px;width:36px;height:30px;border-radius:12px 12px 12px 3px;background:#fff}
+.n small{display:block;font-size:24px;font-weight:700;color:var(--ink-soft)}
+.n b{font-size:42px;font-weight:700;color:var(--ink)}
+.sm{position:absolute;left:90px;right:90px;font-size:52px;font-weight:600}
+.ej{position:absolute;right:90px;top:236px;background:var(--ink);color:#fff;border-radius:999px;padding:10px 24px;font-size:24px;font-weight:800;letter-spacing:.14em}
+.kk{position:absolute;left:90px;top:240px;font-size:30px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--clay2)}
+.vit{position:absolute;left:90px;right:90px;top:330px;padding:34px 38px}
+.vit b{font-family:'Fraunces';font-size:46px;display:block}
+.vit small{font-size:26px;color:var(--ink-soft)}
+.prod{display:flex;align-items:center;gap:24px;margin-top:22px}
+.prod i{width:124px;height:124px;border-radius:22px;flex:none;background-image:url(assets/ia/s1_pan_editorial.png);background-size:640px 360px}
+.prod div{flex:1;font-size:36px;font-weight:700}
+.prod em{font-style:normal;font-weight:800;font-size:40px}
+.wabar{margin-top:26px;background:var(--wa);color:#073B1E;border-radius:999px;text-align:center;padding:22px;font-weight:800;font-size:32px}
+#one{position:absolute;left:90px;right:90px;top:900px;display:flex}
+.fin{position:absolute;left:90px;right:90px;top:1120px;font-family:'Fraunces';font-weight:700;font-size:112px;line-height:1;letter-spacing:-.03em;color:var(--ink)}
+.fin em{color:var(--green);font-style:italic}
+.wmk{position:absolute;left:0;right:0;top:420px;text-align:center;font-size:92px;color:var(--ink)}
+.cta{position:absolute;left:50%;top:1060px;transform:translateX(-50%);background:var(--clay);color:#fff;border-radius:999px;padding:34px 60px;font-weight:800;font-size:54px;white-space:nowrap}
+.lugares{position:absolute;left:0;right:0;top:1250px;text-align:center;color:var(--ink);font-size:40px;font-weight:700}
+.dir{position:absolute;left:0;right:0;top:1330px;text-align:center;color:var(--ink-soft);font-size:34px;font-weight:600}
+</style></head><body>
+<div id="stage">
+  <div class="scene" id="s1"><div class="big" style="top:640px;font-size:176px;color:#fff"><span>Tu celular,</span><span style="color:var(--sand)"><em>un día</em></span><span style="color:var(--sand)"><em>cualquiera:</em></span></div></div>
+  <div class="scene" id="s2">
+    <div class="hd"><span class="lab">Mensajes sin leer</span><span class="num" id="n">0</span></div>
+    <div id="rain">
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Precio?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Tienes menú?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Hasta cuándo recibes pedidos?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Precio del de chocolate?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Entregas a domicilio?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Qué sabores tienes?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Precio?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Me mandas fotos?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Y el de vainilla?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Sigues ahí?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Tienes menú?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Hola?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿Precio?</b></div></div>
+      <div class="n"><i></i><div><small>Mensaje nuevo</small><b>¿¿Precio??</b></div></div>
+    </div>
+  </div>
+  <div class="scene" id="s3"><div class="big" style="top:660px;font-size:180px;color:#fff"><span>Pones</span><span>tu link…</span><span style="color:var(--sand)"><em>y silencio.</em></span></div></div>
+  <div class="scene" id="s4">
+    <div class="kk">Tu vitrina</div><div class="ej">EJEMPLO</div>
+    <div class="vit card" id="vit"><b>Panadería La Espiga</b><small>guiacomida.com/tunegocio</small>
+      <div class="prod"><i style="background-position:-140px -150px"></i><div>Hogaza de masa madre</div><em>$95</em></div>
+      <div class="prod"><i style="background-position:-320px -190px"></i><div>Conchas (6)</div><em>$90</em></div>
+      <div class="wabar">Pedir por WhatsApp</div>
+    </div>
+    <div class="n" id="one" style="display:flex"><i></i><div><small>Nuevo pedido</small><b style="font-size:36px">1 hogaza y 6 conchas para el sábado</b></div></div>
+    <div class="fin" id="fin">Un mensaje.<br><em>Ya con el pedido.</em></div>
+  </div>
+  <div class="scene" id="s5"><div class="big" style="top:660px;font-size:172px;color:#fff"><span>Sin comisión</span><span style="color:var(--sand)"><em>por pedido.</em></span></div><div class="sm" id="sm5" style="top:1090px;color:#DCEBDF">El cliente es tuyo.</div></div>
+  <div class="scene" id="s6"><div class="big" style="top:600px;font-size:220px;color:#fff"><span>1 mes</span><span style="color:#F2A27F"><em>gratis</em></span><span style="font-size:110px;color:#E9DCCB;margin-top:30px">sin tarjeta</span></div></div>
+  <div class="scene" id="s7">
+    <div class="wmk" id="wmk"><span class="wm"><i>G</i><b>Guia</b><span>Comida</span></span></div>
+    <div class="big" style="top:700px;font-size:110px;color:var(--ink);text-align:center"><span>Arma tu vitrina</span><span><em style="color:var(--clay)">en minutos</em></span></div>
+    <div class="cta" id="cta">Link en el perfil</div>
+    <div class="lugares" id="lug">Solo 100 lugares</div>
+    <div class="dir" id="dir">guiacomida.com/bienvenida2026</div>
+  </div>
+</div>
+<script src="reel_gc.js"></script>
+<script>
+const b=60/105;
+window.T = window.T || [0,4*b,18*b,22*b,32*b,36*b,40*b,48*b];
+const BG=['#C75D38','#FBF6EE','#241B12','#FBF1DC','#3C6B47','#241B12','#FBF6EE'];
+function words(id,lt,step){[...document.querySelectorAll('#'+id+' .big span')].forEach((s,j)=>slam(s,lt-j*step))}
+function anim(t,T){
+  const L=i=>t-T[i];
+  words('s1',L(0),b);
+  {const lt=L(1),D=T[2]-T[1];let n=0;const C=[...$('rain').children],N=C.length;
+   C.forEach((m,j)=>{const k=lt-(0.15+(D-0.9)*Math.pow(j/N,0.7));m.style.display=k>0?'flex':'none';
+     if(k>0){n++;m.style.transform=`scale(${0.75+0.25*back(k/0.22)})`;m.style.opacity=clamp(k/0.08)}});
+   $('n').textContent=n;$('n').style.color=n>6?'#C75D38':'#241B12';
+   const a=Math.max(0,n-5)*1.3;$('s2').style.transform=`translate(${Math.sin(t*47)*a}px,${Math.cos(t*39)*a*0.6}px)`;
+   $('n').style.transform=`scale(${1+0.02*n})`;$('n').style.transformOrigin='right bottom';}
+  words('s3',L(2),b);
+  {const lt=L(3);rise($('vit'),lt-0.1,80,0.45);pop($('one'),lt-2.0,0.4);
+   if(lt>2.5)$('one').style.transform=`scale(${1+0.025*Math.sin((lt-2.5)*6)})`;
+   rise($('fin'),lt-3.2,60,0.4);}
+  {words('s5',L(4),b);rise($('sm5'),L(4)-1.2,30,0.3);}
+  words('s6',L(5),b);
+  {const lt=L(6);pop($('wmk'),lt,0.5);words('s7',lt-0.5,b);
+   $('cta').style.opacity=clamp((lt-1.6)/0.15);$('cta').style.transform=`translateX(-50%) scale(${(0.6+0.4*back((lt-1.6)/0.45))*(1+0.035*Math.sin(lt*7))})`;
+   rise($('lug'),lt-2.0,30,0.3);rise($('dir'),lt-2.3,30,0.3);}
+}
+render(0);
+</script></body></html>

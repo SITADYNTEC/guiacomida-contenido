@@ -1,0 +1,139 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* R7 · Top 3 con voz Liza y subtítulos: "3 cosas que tu cliente quiere ver antes de pedirte" */
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--green)}
+.scene{position:absolute;inset:0;opacity:0}
+.h{position:absolute;left:90px;right:90px;top:250px;font-family:'Fraunces';font-weight:700;letter-spacing:-.03em;line-height:1;font-size:104px}
+.h em{font-style:italic}
+.k{font-family:'Albert Sans';font-size:28px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:26px;display:block}
+.num{position:absolute;left:90px;top:220px;width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-weight:700;font-size:100px}
+.hn{top:410px;font-size:112px}
+#subs{position:absolute;left:60px;right:60px;top:1440px;text-align:center;font-family:'Albert Sans';font-weight:800;font-size:58px;line-height:1.5;z-index:9;opacity:0}
+#subs span{background:#241B12;color:#fff;padding:6px 14px;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+#subs span.on{background:#fff;color:var(--ink)}
+.ej{position:absolute;right:90px;top:270px;background:var(--ink);color:#fff;border-radius:999px;padding:10px 24px;font-size:24px;font-weight:800;letter-spacing:.14em}
+/* s1 */
+.tres{position:absolute;left:90px;top:640px;font-family:'Fraunces';font-weight:700;font-size:560px;line-height:.8;color:var(--sand);letter-spacing:-.04em}
+.cosas{position:absolute;left:470px;top:860px;font-family:'Fraunces';font-style:italic;font-weight:700;font-size:170px;color:#fff}
+.dot{position:absolute;top:1180px;width:110px;height:110px;border-radius:50%;background:var(--sand);color:var(--green);font-family:'Fraunces';font-weight:700;font-size:70px;display:flex;align-items:center;justify-content:center;opacity:0}
+/* s2 menú */
+.menu{position:absolute;left:90px;right:90px;top:720px;padding:20px 44px}
+.ln{display:flex;justify-content:space-between;font-size:42px;padding:26px 0;border-bottom:2px solid #F1E8D8;font-weight:600;opacity:0}
+.ln:last-child{border:none}.ln b{font-weight:800;color:var(--clay2)}
+.ask{position:absolute;right:70px;top:1190px;background:var(--ink);color:#fff;border-radius:34px 34px 8px 34px;padding:28px 38px;font-size:50px;font-weight:700;opacity:0;transform-origin:right bottom}
+/* s3 fotos */
+.ph{position:absolute;background:#fff;padding:16px;border-radius:26px;box-shadow:0 30px 60px rgba(36,27,18,.35);opacity:0}
+.ph i{display:block;border-radius:14px;background-image:url(assets/ia/s1_pan_editorial.png)}
+.il{position:absolute;left:90px;top:1380px;font-size:24px;font-weight:700;letter-spacing:.12em;color:#FFE9DE;text-transform:uppercase}
+/* s4 pedir */
+.btn{position:absolute;left:90px;right:90px;top:740px;background:var(--wa);color:#073B1E;border-radius:999px;text-align:center;padding:44px;font-weight:800;font-size:62px;opacity:0}
+.order{position:absolute;left:90px;top:960px;max-width:800px;background:#fff;color:var(--ink);border-radius:30px 30px 30px 8px;padding:28px 34px;font-size:40px;font-weight:600;line-height:1.25;transform-origin:left bottom;opacity:0}
+.order small{display:block;font-size:23px;font-weight:800;letter-spacing:.14em;color:var(--green);margin-bottom:8px}
+.zero{position:absolute;right:90px;top:1230px;background:var(--sand);color:var(--ink);border-radius:999px;padding:24px 40px;font-weight:800;font-size:44px;opacity:0}
+/* s5 vitrina */
+.phone{position:absolute;left:90px;top:600px;width:470px;height:800px;background:#1b140d;border-radius:60px;padding:16px;box-shadow:0 40px 80px rgba(36,27,18,.30)}
+.scr{background:var(--cream);border-radius:46px;height:100%;overflow:hidden;position:relative}
+.cover{height:170px;background-image:url(assets/ia/s1_pan_editorial.png);background-size:cover;background-position:center}
+.bz{padding:22px 24px 0}
+.bz b{font-family:'Fraunces';font-size:31px;display:block}
+.bz small{font-size:18px;color:var(--ink-soft);font-weight:700;letter-spacing:.1em}
+.pr{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:12px;margin-top:14px}
+.pr i{width:74px;height:74px;border-radius:12px;flex:none;background-image:url(assets/ia/s1_pan_editorial.png);background-size:400px 225px}
+.pr div{flex:1;font-size:20px;font-weight:600}.pr em{font-style:normal;font-weight:800;font-size:22px}
+.wabar{position:absolute;left:20px;right:20px;bottom:24px;background:var(--wa);color:#073B1E;border-radius:999px;text-align:center;padding:17px;font-weight:800;font-size:22px}
+.chk{position:absolute;left:600px;right:60px;background:#fff;border-radius:26px;padding:26px 28px;font-size:34px;font-weight:700;display:flex;align-items:center;gap:18px;box-shadow:0 14px 30px rgba(36,27,18,.14);opacity:0}
+.chk:before{content:'✓';flex:none;width:52px;height:52px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:32px}
+/* s6 / s7 */
+.big{position:absolute;left:0;right:0;text-align:center;font-family:'Fraunces';font-weight:700;letter-spacing:-.03em;color:#fff}
+.big em{font-style:italic;color:var(--sand)}
+.wmk{position:absolute;left:0;right:0;top:330px;text-align:center;font-size:96px;color:#fff}
+.cta{position:absolute;left:50%;top:1000px;transform:translateX(-50%);background:var(--clay);color:#fff;border-radius:999px;padding:34px 60px;font-weight:800;font-size:56px;white-space:nowrap}
+.dir{position:absolute;left:0;right:0;top:1180px;text-align:center;color:#E9DCCB;font-size:38px;font-weight:600}
+</style></head><body>
+<div id="stage">
+  <div class="scene" id="s1">
+    <div class="h" id="h1" style="color:#fff"><span class="k" style="color:#CFE6D4">Antes de pedirte</span>Tu cliente quiere ver</div>
+    <div class="tres" id="tres">3</div><div class="cosas" id="cosas">cosas</div>
+    <div class="dot" style="left:470px">1</div><div class="dot" style="left:610px">2</div><div class="dot" style="left:750px">3</div>
+  </div>
+  <div class="scene" id="s2">
+    <div class="num" id="n2" style="background:var(--clay);color:#fff">1</div><div class="ej">EJEMPLO</div>
+    <div class="h hn" id="h2" style="color:var(--ink)">Tu menú <em style="color:var(--clay)">con precios</em></div>
+    <div class="menu card">
+      <div class="ln"><span>Hogaza de masa madre</span><b>$95</b></div>
+      <div class="ln"><span>Conchas (6)</span><b>$90</b></div>
+      <div class="ln"><span>Rol de canela</span><b>$35</b></div>
+      <div class="ln"><span>Pastel de chocolate</span><b>$380</b></div>
+    </div>
+    <div class="ask" id="ask">¿Cuánto cuesta?</div>
+  </div>
+  <div class="scene" id="s3">
+    <div class="num" id="n3" style="background:var(--sand);color:var(--clay2)">2</div>
+    <div class="h hn" id="h3" style="color:#fff">Fotos de <em style="color:var(--sand)">lo que haces</em></div>
+    <div class="ph" id="pa" style="left:90px;top:690px"><i style="width:440px;height:440px;background-size:1472px 828px;background-position:-234px -257px"></i></div>
+    <div class="ph" id="pb" style="left:560px;top:790px"><i style="width:400px;height:400px;background-size:1792px 1008px;background-position:-871px -500px"></i></div>
+    <div class="ph" id="pc" style="left:330px;top:1010px"><i style="width:330px;height:330px;background-size:1792px 1008px;background-position:-1150px -420px"></i></div>
+    <div class="il" id="il">Fotos ilustrativas</div>
+  </div>
+  <div class="scene" id="s4">
+    <div class="num" id="n4" style="background:var(--wa);color:#073B1E">3</div>
+    <div class="h hn" id="h4" style="color:#fff">Cómo <em style="color:var(--wa)">pedirte</em></div>
+    <div class="btn" id="btn">Pedir por WhatsApp</div>
+    <div class="order" id="ord"><small>NUEVO PEDIDO · EJEMPLO</small>Hola, quiero 1 hogaza y 6 conchas para el sábado.</div>
+    <div class="zero" id="zero">Sin comisión por pedido</div>
+  </div>
+  <div class="scene" id="s5">
+    <div class="h" id="h5" style="color:var(--ink);font-size:100px">Las tres caben en <em style="color:var(--clay)">tu vitrina</em></div>
+    <div class="phone" id="ph5"><div class="scr"><div class="cover"></div>
+      <div class="bz"><small>EJEMPLO</small><b>Panadería La Espiga</b>
+        <div class="pr"><i style="background-position:-86px -92px"></i><div>Hogaza de masa madre</div><em>$95</em></div>
+        <div class="pr"><i style="background-position:-200px -118px"></i><div>Conchas (6)</div><em>$90</em></div>
+        <div class="pr"><i style="background-position:-255px -90px"></i><div>Concha de chocolate</div><em>$18</em></div>
+      </div><div class="wabar">Pedir por WhatsApp</div></div></div>
+    <div class="chk" style="top:720px">Precios</div>
+    <div class="chk" style="top:880px">Fotos</div>
+    <div class="chk" style="top:1040px">WhatsApp</div>
+  </div>
+  <div class="scene" id="s6">
+    <div id="g"><div class="big" id="g1" style="top:560px;font-size:210px;line-height:.95">1 mes<br><em>gratis</em></div>
+    <div class="big" id="g2" style="top:1010px;font-size:90px;color:#CFE6D4">sin tarjeta</div></div>
+    <div class="big" id="g3" style="top:1190px;font-size:76px;opacity:0">Solo <em id="cnt">0</em> lugares</div>
+  </div>
+  <div class="scene" id="s7">
+    <div class="wmk" id="wmk"><span class="wm"><i>G</i><b>Guia</b><span>Comida</span></span></div>
+    <div class="big" id="c1" style="top:620px;font-size:120px;line-height:1">Arma tu<br><em>vitrina hoy</em></div>
+    <div class="cta" id="cta">Link en el perfil</div>
+    <div class="dir" id="dir">guiacomida.com/bienvenida2026</div>
+  </div>
+  <div id="subs"></div>
+</div>
+<script src="reel_gc.js"></script>
+<script>
+window.T = window.T || [0,3.70,9.85,14.05,19.50,22.22,26.58,29.5];
+const BG=['#3C6B47','#FBF6EE','#C75D38','#241B12','#FBF1DC','#3C6B47','#241B12'];
+window.W = [["Antes", 0.15, 0.43], ["de", 0.47, 0.55], ["pedirte,", 0.63, 1.27], ["tu", 1.35, 1.43], ["cliente", 1.51, 1.83], ["quiere", 1.91, 2.07], ["ver", 2.15, 2.23], ["tres", 2.39, 2.63], ["cosas…", 2.71, 3.67], ["Uno:", 3.75, 4.39], ["tu", 4.43, 4.47], ["menú", 4.55, 4.79], ["con", 4.87, 5.03], ["precios.", 5.11, 5.67], ["Si", 6.07, 6.15], ["tiene", 6.23, 6.39], ["que", 6.43, 6.47], ["preguntar", 6.55, 6.95], ["cuánto", 7.11, 7.43], ["cuesta,", 7.47, 8.07], ["puede", 8.11, 8.31], ["que", 8.39, 8.47], ["ya", 8.55, 8.63], ["no", 8.67, 8.71], ["escriba…", 8.79, 9.75], ["Dos:", 9.91, 10.55], ["fotos", 10.63, 10.95], ["de", 10.99, 11.03], ["lo", 11.11, 11.15], ["que", 11.19, 11.27], ["haces.", 11.35, 11.83], ["Lo", 12.15, 12.23], ["que", 12.27, 12.31], ["se", 12.39, 12.55], ["ve,", 12.67, 12.87], ["se", 13.03, 13.11], ["antoja…", 13.31, 14.07], ["Tres:", 14.11, 14.79], ["cómo", 14.87, 15.11], ["pedirte.", 15.19, 15.75], ["Un", 16.15, 16.23], ["botón", 16.31, 16.55], ["directo", 16.71, 16.9], ["a", 16.92, 16.95], ["tu", 16.99, 17.03], ["WhatsApp,", 17.11, 17.75], ["sin", 17.83, 17.99], ["comisión", 18.07, 18.47], ["por", 18.51, 18.55], ["pedido…", 18.63, 19.43], ["Las", 19.55, 19.67], ["tres", 19.75, 19.99], ["caben", 20.07, 20.31], ["en", 20.39, 20.43], ["tu", 20.47, 20.55], ["vitrina", 20.63, 20.95], ["de", 21.03, 21.11], ["GuiaComida…", 21.19, 22.23], ["Tu", 22.27, 22.31], ["primer", 22.39, 22.63], ["mes", 22.71, 22.87], ["es", 22.95, 23.03], ["gratis,", 23.11, 23.75], ["sin", 23.83, 23.91], ["tarjeta.", 23.99, 24.79], ["Son", 24.87, 24.95], ["solo", 25.03, 25.27], ["cien", 25.43, 25.59], ["lugares.", 25.67, 26.55], ["Entra", 26.63, 26.79], ["al", 26.87, 26.95], ["link", 27.07, 27.19], ["del", 27.27, 27.35], ["perfil.", 27.59, 28.07]];
+function head(n,h,lt){pop($(n),lt,0.4);rise($(h),lt-0.15,50,0.4)}
+function anim(t,T){
+  const L=i=>t-T[i];
+  {const lt=L(0);rise($('h1'),lt,60,0.4);slam($('tres'),lt-1.0);rise($('cosas'),lt-1.3,40,0.3);
+   $('tres').style.transform+=` rotate(${-4+4*ease((lt-1)/0.5)}deg)`;
+   document.querySelectorAll('#s1 .dot').forEach((d,j)=>pop(d,lt-2.0-j*0.35,0.35));}
+  {const lt=L(1);head('n2','h2',lt);document.querySelectorAll('#s2 .ln').forEach((p,j)=>rise(p,lt-0.5-j*0.3,30,0.3));
+   const a=$('ask');pop(a,lt-2.5,0.35);const out=ease((lt-4.3)/0.6);
+   if(lt>4.3){a.style.opacity=1-0.85*out;a.style.transform=`translateX(${out*120}px) scale(${1-0.15*out})`}
+   document.querySelector('#s2 .menu').style.transform=`scale(${1+0.03*ease(lt/6)})`;}
+  {const lt=L(2);head('n3','h3',lt);[['pa',-4],['pb',5],['pc',-2]].forEach(([id,r],j)=>{const k=lt-0.5-j*0.5;pop($(id),k,0.45);$(id).style.transform+=` rotate(${r+Math.sin(t*1.6+j)*1.2}deg)`});
+   rise($('il'),lt-2.2,20,0.3);}
+  {const lt=L(3);head('n4','h4',lt);pop($('btn'),lt-0.5,0.4);const tap=lt-2.2;
+   if(tap>0){$('btn').style.transform=`scale(${1-0.06*Math.sin(clamp(tap/0.35)*Math.PI)})`;$('btn').style.filter=tap<0.35?'brightness(.86)':'none'}
+   pop($('ord'),lt-2.7,0.35);pop($('zero'),lt-3.75,0.4);if(lt>4.2)$('zero').style.transform=`scale(${1+0.04*Math.sin((lt-4.2)*7)})`;}
+  {const lt=L(4);rise($('h5'),lt,50,0.35);$('ph5').style.transform=`translateY(${(1-back((lt-0.15)/0.6))*700}px) rotate(-3deg)`;
+   document.querySelectorAll('#s5 .chk').forEach((c,j)=>pop(c,lt-0.8-j*0.4,0.35));}
+  {const lt=L(5);slam($('g1'),lt-0.3);rise($('g2'),lt-1.4,30,0.3);
+   const k=ease((lt-2.6)/0.4);$('g').style.transform=`translateY(${-90*k}px)`;
+   rise($('g3'),lt-2.6,40,0.3);$('cnt').textContent=Math.round(100*ease((lt-2.7)/0.8));}
+  {const lt=L(6);pop($('wmk'),lt,0.5);rise($('c1'),lt-0.2,50,0.4);
+   $('cta').style.opacity=clamp((lt-0.6)/0.15);$('cta').style.transform=`translateX(-50%) scale(${(0.6+0.4*back((lt-0.6)/0.45))*(1+0.035*Math.sin(lt*7))})`;rise($('dir'),lt-1.0,30,0.3);}
+}
+render(0);
+</script></body></html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* P8 · Carrusel quiz "desliza para ver la respuesta" */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:20px}
+.kicker{position:absolute;left:84px;top:96px}
+h1{position:absolute;left:84px;right:84px;top:170px;font-size:128px;line-height:.98}
+h2{position:absolute;left:84px;right:84px;top:170px;font-size:84px;line-height:1.02}
+.who{font-size:22px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px;display:block}
+.bub{border-radius:32px 32px 32px 8px;padding:26px 34px;font-size:40px;font-weight:600;line-height:1.25;background:#fff;color:var(--ink);box-shadow:0 14px 34px rgba(36,27,18,.12)}
+.me{border-radius:32px 32px 8px 32px;background:#DCF8C6}
+.swipe{position:absolute;right:84px;bottom:64px;font-size:30px;font-weight:800;display:flex;align-items:center;gap:16px}
+.swipe i{font-style:normal;display:inline-flex;width:64px;height:64px;border-radius:50%;align-items:center;justify-content:center;font-size:36px}
+.wmf{position:absolute;left:84px;bottom:70px;font-size:38px}
+.opt{position:absolute;left:84px;right:84px;display:flex;gap:26px;align-items:flex-start}
+.let{flex:none;width:110px;height:110px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-weight:700;font-size:70px}
+.opt .bub{flex:1;font-size:36px}
+.link{display:block;margin-top:14px;background:#fff;border-radius:16px;padding:12px 20px;font-size:29px;font-weight:700;color:var(--green)}
+.link small{display:block;font-size:19px;letter-spacing:.14em;color:var(--ink-soft);font-weight:800}
+.why{position:absolute;left:84px;right:84px;top:640px;background:var(--cream);color:var(--ink);border-radius:32px;padding:20px 44px}
+.why div{font-size:35px;font-weight:600;line-height:1.25;padding:24px 0 24px 64px;position:relative;border-bottom:2px solid #F1E8D8}
+.why div:last-child{border:none}
+.why div:before{content:'✓';position:absolute;left:0;top:24px;width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:27px}
+.cta{position:absolute;left:84px;top:800px;background:#fff;color:var(--clay2);border-radius:999px;padding:30px 54px;font-weight:800;font-size:50px}
+</style></head><body>
+<div class="slide" style="background:var(--cream)">
+  <div class="kicker" style="color:var(--clay2)">Quiz para tu negocio</div>
+  <h1>¿Qué mensaje <em style="color:var(--clay)">vende más?</em></h1>
+  <div class="bub" style="position:absolute;left:84px;top:720px;max-width:760px"><span class="who" style="color:var(--ink-soft)">Tu cliente escribe</span>Hola, ¿qué pasteles tienes?</div>
+  <div style="position:absolute;left:84px;right:84px;top:960px;font-size:40px;font-weight:600;color:var(--ink2);line-height:1.3">Tienes dos formas de contestar.<br>Elige la tuya antes de deslizar.</div>
+  <span class="wm wmf"><i>G</i><b>Guia</b><span>Comida</span></span>
+  <div class="swipe" style="color:var(--clay2)">Desliza<i style="background:var(--clay);color:#fff">→</i></div>
+</div>
+<div class="slide" style="background:var(--sand)">
+  <div class="kicker" style="color:var(--clay2)">¿A o B?</div>
+  <h2 style="font-size:76px">"Hola, ¿qué pasteles <em style="color:var(--clay)">tienes?"</em></h2>
+  <div class="opt" style="top:430px"><div class="let" style="background:var(--ink);color:#fff">A</div>
+    <div class="bub me">Tengo de chocolate, vainilla y tres leches. ¿Cuál te interesa?</div></div>
+  <div class="opt" style="top:740px"><div class="let" style="background:var(--clay);color:#fff">B</div>
+    <div class="bub me">Aquí está mi menú con fotos y precios. Me pides directo por WhatsApp.
+      <span class="link"><small>EJEMPLO</small>guiacomida.com/tunegocio</span></div></div>
+  <span class="wm wmf"><i>G</i><b>Guia</b><span>Comida</span></span>
+  <div class="swipe" style="color:var(--clay2)">La respuesta<i style="background:var(--clay);color:#fff">→</i></div>
+</div>
+<div class="slide" style="background:var(--green);color:#fff">
+  <div class="kicker" style="color:#CFE6D4">La respuesta</div>
+  <h2 style="font-size:92px">El B se lo pone <em style="color:var(--sand)">más fácil a tu cliente.</em></h2>
+  <div class="why">
+    <div>Ve todo de una vez: qué hay, cómo se ve y cuánto cuesta.</div>
+    <div>No tiene que preguntar tres veces para decidirse.</div>
+    <div>Tú dejas de escribir lo mismo en cada chat.</div>
+  </div>
+  <span class="wm wmf" style="color:#fff"><i style="background:var(--sand);color:var(--green)">G</i><b>Guia</b><span>Comida</span></span>
+  <div class="swipe" style="color:#fff">Arma tu link<i style="background:var(--sand);color:var(--green)">→</i></div>
+</div>
+<div class="slide" style="background:var(--clay);color:#fff">
+  <div class="kicker" style="color:#FFE9DE">Tu vitrina en GuiaComida</div>
+  <h2 style="font-size:104px">Tu menú, tus fotos y tus precios <em style="color:var(--sand)">en un link.</em></h2>
+  <div class="cta">1 mes gratis, sin tarjeta</div>
+  <div style="position:absolute;left:84px;right:84px;top:970px;font-size:40px;font-weight:600;line-height:1.35;color:#FFE9DE">Solo 100 lugares.<br>Link en el perfil: <b style="color:#fff">guiacomida.com/bienvenida2026</b></div>
+  <span class="wm wmf" style="color:#fff"><i style="background:#fff;color:var(--clay)">G</i><b>Guia</b><span>Comida</span></span>
+</div>
+</body></html>
