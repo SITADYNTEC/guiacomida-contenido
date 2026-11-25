@@ -6,3 +6,4 @@ Registro para no repetir un formato en las 2 semanas anteriores.
 |---|---|---|---|---|---|
 | S0 · 2026-11-16 | P1 carrusel lanzamiento (barro/crema/tinta/arena/verde) | R1 texto cinético sin voz | P3 frase (tinta) | R4 producto con voz Liza + subtítulos | P4 checklist (arena) |
 | S1 · 2026-11-23 | P10 ficha de ejemplo (crema) | R3 antes/después pantalla dividida sin voz | P2 mito vs. realidad (verde) | R2 POV con voz Liza + subtítulos | P5 foto editorial IA de pan (barro) |
+| S2 · 2026-11-30 | P7 comparativa DM vs. vitrina (tinta) | R6 lluvia de notificaciones sin voz | P9 meme 2 paneles (arena) | R7 top 3 con voz Liza + subtítulos | P8 carrusel quiz (crema/arena/verde/barro) |
