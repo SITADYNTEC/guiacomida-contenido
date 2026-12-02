@@ -1,0 +1,119 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* R8 · Quiz "¿Cuánto le ganas a este pastel?" A/B/C (sin voz, música 105 BPM, datos de ejemplo) */
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--clay)}
+.scene{position:absolute;inset:0;opacity:0}
+.big{position:absolute;left:90px;right:90px;font-family:'Fraunces';font-weight:700;letter-spacing:-.03em;line-height:.98}
+.big span{display:block;opacity:0}
+.big em{font-style:italic}
+.kk{position:absolute;left:90px;top:240px;font-size:30px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.ej{position:absolute;right:90px;top:236px;background:var(--ink);color:#fff;border-radius:999px;padding:10px 24px;font-size:24px;font-weight:800;letter-spacing:.14em}
+.cake{position:absolute;left:90px;right:90px;top:330px;padding:36px 44px}
+.cake small{font-size:26px;font-weight:800;letter-spacing:.14em;color:var(--ink-soft);text-transform:uppercase}
+.cake h3{font-size:60px;margin-top:4px}
+.sell{display:flex;justify-content:space-between;align-items:center;background:var(--green);color:#fff;border-radius:24px;padding:20px 30px;margin:22px 0 6px;font-size:38px;font-weight:700}
+.sell b{font-family:'Fraunces';font-size:84px;line-height:1}
+.ln{display:flex;justify-content:space-between;font-size:42px;padding:23px 0;border-bottom:2px solid #F1E8D8;font-weight:600;opacity:0}
+.ln:last-child{border:none}.ln b{font-weight:800;color:var(--clay2)}
+.ask{position:absolute;right:90px;top:1150px;background:var(--ink);color:#fff;border-radius:34px 34px 8px 34px;padding:28px 40px;font-size:54px;font-weight:700;opacity:0;transform-origin:right bottom}
+.q{position:absolute;left:90px;right:90px;top:250px;font-family:'Fraunces';font-weight:700;font-size:112px;line-height:1;letter-spacing:-.03em;color:#fff}
+.q em{font-style:italic;color:var(--sand)}
+.op{position:absolute;left:90px;right:90px;display:flex;align-items:center;gap:34px;background:#fff;color:var(--ink);border-radius:999px;padding:22px 30px;font-size:84px;font-weight:800;opacity:0}
+.op b{flex:none;width:130px;height:130px;border-radius:50%;background:var(--clay);color:#fff;font-family:'Fraunces';font-size:84px;display:flex;align-items:center;justify-content:center}
+.count{position:absolute;right:90px;top:1250px;width:230px;height:230px;border-radius:50%;background:var(--sand);color:var(--ink);font-family:'Fraunces';font-weight:700;font-size:150px;display:flex;align-items:center;justify-content:center;opacity:0}
+.think{position:absolute;left:90px;top:1320px;width:560px;color:#D9C9B4;font-size:46px;font-weight:700;line-height:1.2;opacity:0}
+.prog{position:absolute;left:90px;right:90px;top:1540px;height:16px;border-radius:8px;background:#3A2E22;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--clay);width:0}
+.win{position:absolute;left:90px;right:90px;top:820px;display:flex;align-items:center;gap:40px;background:var(--cream);color:var(--ink);border-radius:999px;padding:30px 40px;font-size:170px;font-weight:800;font-family:'Fraunces';box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.win b{flex:none;width:200px;height:200px;border-radius:50%;background:var(--clay);color:#fff;font-size:130px;display:flex;align-items:center;justify-content:center}
+.lose{position:absolute;left:90px;font-size:54px;font-weight:800;color:#CFE6D4;opacity:.0}
+.lose s{text-decoration-thickness:5px}
+.m{position:absolute;left:90px;right:90px;display:flex;justify-content:space-between;align-items:baseline;font-size:48px;font-weight:700;color:var(--ink);opacity:0}
+.m b{font-family:'Fraunces';font-size:104px}
+.res{position:absolute;left:90px;right:90px;top:870px;background:var(--ink);color:#fff;border-radius:34px;padding:26px 44px;display:flex;justify-content:space-between;align-items:center;font-size:42px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:0}
+.res b{font-family:'Fraunces';font-size:130px;color:var(--sand);line-height:1;letter-spacing:-.02em}
+.note{position:absolute;left:90px;right:90px;top:1160px;font-size:54px;font-weight:700;line-height:1.22;color:var(--ink2);opacity:0}
+.note b{color:var(--clay2)}
+.sm{position:absolute;left:90px;right:90px;font-size:52px;font-weight:600}
+.wmk{position:absolute;left:0;right:0;top:420px;text-align:center;font-size:92px;color:var(--ink)}
+.cta{position:absolute;left:50%;top:1100px;transform:translateX(-50%);background:var(--clay);color:#fff;border-radius:999px;padding:34px 60px;font-weight:800;font-size:54px;white-space:nowrap}
+.lugares{position:absolute;left:0;right:0;top:1290px;text-align:center;color:var(--ink);font-size:40px;font-weight:700}
+.dir{position:absolute;left:0;right:0;top:1370px;text-align:center;color:var(--ink-soft);font-size:34px;font-weight:600}
+</style></head><body>
+<div id="stage">
+  <div class="scene" id="s1"><div class="big" style="top:560px;font-size:150px;color:#fff"><span style="font-size:90px;color:var(--sand)"><em>Quiz rápido:</em></span><span>¿Cuánto</span><span>le ganas a</span><span style="color:var(--sand)"><em>este pastel?</em></span></div></div>
+  <div class="scene" id="s2">
+    <div class="kk" style="color:var(--clay2)">Los datos</div><div class="ej">EJEMPLO</div>
+    <div class="cake card" id="cake"><small>Receta</small><h3>Pastel de chocolate</h3>
+      <div class="sell"><span>Lo vendes en</span><b>$350</b></div>
+      <div class="ln"><span>Ingredientes</span><b>$150</b></div>
+      <div class="ln"><span>Caja y base</span><b>$25</b></div>
+      <div class="ln"><span>Gas y luz</span><b>$15</b></div>
+      <div class="ln"><span>Tu tiempo (2 h)</span><b>$100</b></div>
+    </div>
+    <div class="ask" id="ask">¿Y a ti cuánto te queda?</div>
+  </div>
+  <div class="scene" id="s3">
+    <div class="q" id="q3">¿Cuánto <em>te queda?</em></div>
+    <div class="op" style="top:560px"><b>A</b>$200</div>
+    <div class="op" style="top:780px"><b>B</b>$150</div>
+    <div class="op" style="top:1000px"><b>C</b>$60</div>
+    <div class="think" id="think">Piénsalo antes de que se acabe el tiempo</div>
+    <div class="count" id="count">3</div>
+    <div class="prog"><i id="pg"></i></div>
+  </div>
+  <div class="scene" id="s4">
+    <div class="big" style="top:330px;font-size:170px;color:#fff"><span>Es la <em style="color:var(--sand)">C</em></span></div>
+    <div class="win" id="win"><b>C</b>$60</div>
+    <div class="lose" id="la" style="top:1200px"><s>A · $200</s></div>
+    <div class="lose" id="lb" style="top:1290px"><s>B · $150</s></div>
+  </div>
+  <div class="scene" id="s5">
+    <div class="kk" style="color:var(--clay2)">La cuenta completa</div><div class="ej">EJEMPLO</div>
+    <div class="m" id="m1" style="top:380px"><span>Precio</span><b>$350</b></div>
+    <div class="m" id="m2" style="top:580px;color:var(--clay2)"><span>Costo real</span><b>− $290</b></div>
+    <div class="res" id="res">Te quedan<b>$60</b></div>
+    <div class="note" id="note">Si solo restas los ingredientes, crees que ganas <b>$200.</b></div>
+  </div>
+  <div class="scene" id="s6"><div class="big" style="top:600px;font-size:140px;color:#fff"><span>En tu panel</span><span>ves cuánto</span><span style="color:var(--sand)"><em>le ganas</em></span><span style="color:var(--sand)"><em>a cada receta.</em></span></div></div>
+  <div class="scene" id="s7"><div class="big" style="top:600px;font-size:220px;color:#fff"><span>1 mes</span><span style="color:#F2A27F"><em>gratis</em></span><span style="font-size:110px;color:#E9DCCB;margin-top:30px">sin tarjeta</span></div></div>
+  <div class="scene" id="s8">
+    <div class="wmk" id="wmk"><span class="wm"><i>G</i><b>Guia</b><span>Comida</span></span></div>
+    <div class="big" style="top:700px;font-size:110px;color:var(--ink);text-align:center"><span>Costea tus recetas</span><span><em style="color:var(--clay)">desde hoy</em></span></div>
+    <div class="cta" id="cta">Link en el perfil</div>
+    <div class="lugares" id="lug">Solo 100 lugares</div>
+    <div class="dir" id="dir">guiacomida.com/bienvenida2026</div>
+  </div>
+</div>
+<script src="reel_gc.js"></script>
+<script>
+const b=60/105;
+window.T = window.T || [0,4*b,12*b,20*b,24*b,32*b,36*b,40*b,48*b];
+const BG=['#C75D38','#FBF6EE','#241B12','#3C6B47','#FBF1DC','#C75D38','#241B12','#FBF6EE'];
+function words(id,lt,step){[...document.querySelectorAll('#'+id+' .big span')].forEach((s,j)=>slam(s,lt-j*step))}
+function anim(t,T){
+  const L=i=>t-T[i];
+  words('s1',L(0),b);
+  {const lt=L(1);const c=$('cake');c.style.opacity=ease(lt/0.3);c.style.transform=`translateY(${(1-back(lt/0.5))*300}px) scale(${1+0.025*ease(lt/4.5)})`;
+   document.querySelectorAll('#s2 .ln').forEach((p,j)=>rise(p,lt-(j+2)*b+0.05,30,0.25));
+   const s=document.querySelector('#s2 .sell');s.style.transform=`scale(${0.8+0.2*back((lt-b)/0.35)})`;s.style.opacity=clamp((lt-b)/0.1);
+   pop($('ask'),lt-6*b,0.35);if(lt>6.7*b)$('ask').style.transform=`scale(${1+0.03*Math.sin((lt-6.7*b)*7)})`;}
+  {const lt=L(2);rise($('q3'),lt,50,0.3);document.querySelectorAll('#s3 .op').forEach((o,j)=>{pop(o,lt-(j+1)*b,0.35);
+     if(lt>4*b)o.style.transform=`scale(${1+0.025*Math.sin((lt-4*b)*Math.PI/b+j*1.2)})`});
+   rise($('think'),lt-4*b,30,0.3);const k=Math.floor((lt-5*b)/b);const c=$('count');
+   if(lt>=5*b){c.textContent=Math.max(1,3-k);const f=(lt-5*b)-k*b;c.style.opacity=1;c.style.transform=`scale(${1.5-0.5*ease(f/0.2)})`}else c.style.opacity=0;
+   $('pg').style.width=(100*clamp(lt/(8*b)))+'%';}
+  {const lt=L(3);words('s4',lt,b);const w=$('win');w.style.opacity=clamp((lt-0.25)/0.1);
+   w.style.transform=`scale(${(1.5-0.5*ease((lt-0.25)/0.25))*(1+0.03*Math.sin(Math.max(0,lt-0.6)*8))}) rotate(-2deg)`;
+   rise($('la'),lt-b*1.5,20,0.25);rise($('lb'),lt-b*2,20,0.25);$('la').style.opacity=0.75*clamp((lt-b*1.5)/0.25);$('lb').style.opacity=0.75*clamp((lt-b*2)/0.25);}
+  {const lt=L(4);rise($('m1'),lt-0.1,40,0.3);rise($('m2'),lt-b-0.1,40,0.3);
+   const r=$('res');r.style.opacity=clamp((lt-2*b)/0.1);r.style.transform=`scale(${1.4-0.4*ease((lt-2*b)/0.25)})`;
+   rise($('note'),lt-4*b,40,0.35);if(lt>5.5*b)$('note').style.transform=`scale(${1+0.02*Math.sin((lt-5.5*b)*5)})`;$('note').style.transformOrigin='left center';}
+  words('s6',L(5),b*0.9);
+  words('s7',L(6),b);
+  {const lt=L(7);pop($('wmk'),lt,0.5);words('s8',lt-0.5,b);
+   $('cta').style.opacity=clamp((lt-1.6)/0.15);$('cta').style.transform=`translateX(-50%) scale(${(0.6+0.4*back((lt-1.6)/0.45))*(1+0.035*Math.sin(lt*7))})`;
+   rise($('lug'),lt-2.0,30,0.3);rise($('dir'),lt-2.3,30,0.3);}
+}
+render(0);
+</script></body></html>
