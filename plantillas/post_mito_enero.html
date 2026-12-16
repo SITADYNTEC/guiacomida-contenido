@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* P2 · Mito vs. realidad "En enero nadie compra" (fondo barro, realidad como calendario de antojos) */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--clay);color:#fff}
+.kicker{position:absolute;left:84px;top:84px;color:#FFE1D3}
+.lab{display:inline-flex;align-items:center;gap:16px;font-size:26px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.lab i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;font-size:36px;font-weight:900;letter-spacing:0}
+.mito{position:absolute;left:84px;right:84px;top:150px;background:#A94A2A;border-radius:32px;padding:36px 44px;transform:rotate(1.2deg)}
+.mito .lab{color:#FFD2BE}.mito .lab i{background:#FFD2BE;color:#A94A2A}
+.mito p{font-family:'Fraunces';font-weight:600;font-size:66px;line-height:1.05;margin-top:16px;color:#FFE9DE;white-space:nowrap}
+.mito p s{text-decoration-thickness:6px;text-decoration-color:var(--ink)}
+.real{position:absolute;left:84px;right:84px;top:388px;background:var(--cream);color:var(--ink);border-radius:32px;padding:40px 44px 36px;box-shadow:0 30px 70px rgba(80,30,10,.35)}
+.real .lab{color:var(--green)}.real .lab i{background:var(--green);color:#fff}
+.real h1{font-size:68px;line-height:1;margin-top:18px;white-space:nowrap}
+.real h1 em{color:var(--clay)}
+.row{display:flex;align-items:center;gap:28px;margin-top:24px}
+.cal{flex:none;width:128px;height:128px;border-radius:22px;background:#fff;border:4px solid var(--ink);overflow:hidden;text-align:center}
+.cal b{display:block;background:var(--ink);color:#fff;font-size:22px;font-weight:800;letter-spacing:.18em;padding:6px 0}
+.cal span{display:block;font-family:'Fraunces';font-weight:700;font-size:62px;line-height:84px;color:var(--clay2)}
+.cal span.sm{font-size:38px}
+.row div.tx{font-size:35px;font-weight:700;line-height:1.18}
+.row div.tx small{display:block;font-size:27px;font-weight:500;color:var(--ink-soft);margin-top:4px}
+.price{position:absolute;left:84px;right:84px;top:1112px;font-size:33px;font-weight:600;line-height:1.3;color:#FFE9DE}
+.price b{color:#fff;font-weight:800}
+.foot{position:absolute;left:84px;right:84px;bottom:50px;display:flex;justify-content:space-between;align-items:center;font-size:27px;font-weight:600;color:#FFE1D3}
+.foot .wm{font-size:40px;color:#fff}
+.foot .wm i{background:var(--sand);color:var(--clay2)}
+</style></head><body>
+<div class="slide">
+  <div class="kicker">Mito vs. realidad</div>
+  <div class="mito"><div class="lab"><i>×</i>Mito</div><p>"En enero <s>nadie compra</s>."</p></div>
+  <div class="real">
+    <div class="lab"><i>✓</i>Realidad</div>
+    <h1>Enero también <em>se antoja.</em></h1>
+    <div class="row"><div class="cal"><b>ENE</b><span>6</span></div><div class="tx">Rosca de Reyes<small>Se encarga desde diciembre</small></div></div>
+    <div class="row"><div class="cal"><b>ENE</b><span class="sm">todo</span></div><div class="tx">Regreso a clases y a la oficina<small>Lunch, comida casera, pan del diario</small></div></div>
+    <div class="row"><div class="cal"><b>FEB</b><span>2</span></div><div class="tx">Tamales de la Candelaria<small>Los pedidos empiezan en enero</small></div></div>
+  </div>
+  <div class="price">Pon tu menú de enero en tu vitrina. <b>Tu primer mes es gratis, sin tarjeta.</b></div>
+  <div class="foot"><span>Solo 100 lugares · link en el perfil</span><span class="wm"><i>G</i><b>Guia</b><span>Comida</span></span></div>
+</div>
+</body></html>
