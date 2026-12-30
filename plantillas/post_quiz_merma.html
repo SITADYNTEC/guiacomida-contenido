@@ -1,0 +1,64 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* P8 · Carrusel quiz "¿Cuánta merma tienes?" (tinta / arena / barro / verde) · S5 2027-01-04 */
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:20px}
+.kicker{position:absolute;left:84px;top:96px}
+h1{position:absolute;left:84px;right:84px;top:180px;font-size:150px;line-height:.95}
+h2{position:absolute;left:84px;right:84px;top:170px;font-size:84px;line-height:1.02}
+.def{position:absolute;left:84px;right:84px;top:690px;border-left:8px solid var(--clay);padding:6px 0 6px 34px;font-size:42px;font-weight:500;line-height:1.3;color:#E9DCCB}
+.def b{color:#fff;font-weight:800}
+.tray{position:absolute;left:84px;right:84px;top:880px;display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.tray i{height:120px;border-radius:50% 50% 46% 46%;background:#D9A066;box-shadow:inset 0 -14px 0 rgba(36,27,18,.18)}
+.tray i.x{background:none;border:5px dashed #7A6A58;box-shadow:none;position:relative}
+.tray i.x:after{content:'?';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-style:normal;font-weight:700;font-size:70px;color:#F2A27F}
+.swipe{position:absolute;right:84px;bottom:64px;font-size:30px;font-weight:800;display:flex;align-items:center;gap:16px}
+.swipe i{font-style:normal;display:inline-flex;width:64px;height:64px;border-radius:50%;align-items:center;justify-content:center;font-size:36px}
+.wmf{position:absolute;left:84px;bottom:70px;font-size:38px}
+.opt{position:absolute;left:84px;right:84px;display:flex;gap:26px;align-items:center}
+.let{flex:none;width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-weight:700;font-size:76px;color:#fff}
+.ans{flex:1;background:#fff;border-radius:30px;padding:30px 38px;font-size:46px;font-weight:700;line-height:1.15;box-shadow:0 14px 34px rgba(36,27,18,.10)}
+.ans small{display:block;font-size:28px;font-weight:500;color:var(--ink-soft);margin-top:6px}
+.why{position:absolute;left:84px;right:84px;top:600px;background:var(--cream);color:var(--ink);border-radius:32px;padding:16px 44px}
+.why div{font-size:36px;font-weight:600;line-height:1.25;padding:24px 0 24px 64px;position:relative;border-bottom:2px solid #F1E8D8}
+.why div:last-child{border:none}
+.why div:before{content:'✓';position:absolute;left:0;top:24px;width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:27px}
+.ab{position:absolute;left:84px;right:84px;top:1040px;font-size:34px;font-weight:600;line-height:1.3;color:#FFE9DE}
+.cta{position:absolute;left:84px;top:790px;background:#fff;color:var(--green);border-radius:999px;padding:30px 54px;font-weight:800;font-size:50px}
+</style></head><body>
+<div class="slide" style="background:var(--ink);color:#fff">
+  <div class="kicker" style="color:#F2A27F">Quiz para tu negocio</div>
+  <h1>¿Cuánta merma <em style="color:#F2A27F">tienes?</em></h1>
+  <div class="def"><b>Merma:</b> lo que compras o preparas y no se vende.</div>
+  <div class="tray"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i class="x"></i><i class="x"></i></div>
+  <span class="wm wmf" style="color:#fff"><i>G</i><b>Guia</b><span>Comida</span></span>
+  <div class="swipe" style="color:#fff">Desliza<i style="background:var(--clay);color:#fff">→</i></div>
+</div>
+<div class="slide" style="background:var(--sand)">
+  <div class="kicker" style="color:var(--clay2)">¿A, B o C?</div>
+  <h2>De cada 10 piezas que preparas, <em style="color:var(--clay)">¿cuántas no se venden?</em></h2>
+  <div class="opt" style="top:590px"><div class="let" style="background:var(--green)">A</div><div class="ans">Casi ninguna<small>0 o 1 de cada 10</small></div></div>
+  <div class="opt" style="top:780px"><div class="let" style="background:var(--clay)">B</div><div class="ans">Unas 2 o 3<small>Depende del día</small></div></div>
+  <div class="opt" style="top:970px"><div class="let" style="background:var(--ink)">C</div><div class="ans">La verdad, no sé<small>Nunca lo he anotado</small></div></div>
+  <span class="wm wmf"><i>G</i><b>Guia</b><span>Comida</span></span>
+  <div class="swipe" style="color:var(--clay2)">La respuesta<i style="background:var(--clay);color:#fff">→</i></div>
+</div>
+<div class="slide" style="background:var(--clay);color:#fff">
+  <div class="kicker" style="color:#FFE9DE">La respuesta</div>
+  <h2 style="font-size:92px">Si elegiste C, <em style="color:var(--sand)">empieza por ahí.</em></h2>
+  <div class="why" style="top:470px">
+    <div>Lo que no anotas, no lo ves: se va sin que te des cuenta.</div>
+    <div>Con una semana de registro ya sabes qué te sobra y qué día.</div>
+    <div>Con ese dato ajustas cuánto preparas y cuánto compras.</div>
+  </div>
+  <div class="ab">¿Elegiste A o B? Anótalo una semana y confirma que no es a ojo.</div>
+  <span class="wm wmf" style="color:#fff"><i style="background:#fff;color:var(--clay)">G</i><b>Guia</b><span>Comida</span></span>
+  <div class="swipe" style="color:#fff">Dónde anotarlo<i style="background:var(--sand);color:var(--clay2)">→</i></div>
+</div>
+<div class="slide" style="background:var(--green);color:#fff">
+  <div class="kicker" style="color:#CFE6D4">Tu panel en GuiaComida</div>
+  <h2 style="font-size:104px">Tu inventario y tu merma, <em style="color:var(--sand)">en un solo lugar.</em></h2>
+  <div class="cta">1 mes gratis, sin tarjeta</div>
+  <div style="position:absolute;left:84px;right:84px;top:960px;font-size:40px;font-weight:600;line-height:1.35;color:#DCEBDF">Solo 100 lugares.<br>Link en el perfil: <b style="color:#fff">guiacomida.com/bienvenida2026</b></div>
+  <span class="wm wmf" style="color:#fff"><i style="background:var(--sand);color:var(--green)">G</i><b>Guia</b><span>Comida</span></span>
+</div>
+</body></html>

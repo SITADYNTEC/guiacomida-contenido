@@ -1,0 +1,123 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* R3 · Antes/después en pantalla dividida: inventario en libreta vs. en el panel (sin voz, música 105 BPM) · S5 2027-01-04 */
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--ink)}
+.scene{position:absolute;inset:0;opacity:0}
+.big{position:absolute;left:90px;right:90px;font-family:'Fraunces';font-weight:700;letter-spacing:-.03em;line-height:.98}
+.big span{display:block;opacity:0}
+.big em{font-style:italic}
+.chip{display:inline-block;border-radius:999px;padding:12px 28px;font-size:28px;font-weight:800;letter-spacing:.2em}
+/* s2 libreta */
+.hd{position:absolute;left:90px;right:90px;top:230px;display:flex;justify-content:space-between;align-items:center}
+.cnt{font-family:'Fraunces';font-weight:700;font-size:54px;color:var(--ink)}
+.cnt b{color:var(--clay);font-size:84px}
+.pad{position:absolute;left:110px;right:110px;top:400px;height:1150px;background:#FFFDF6;border-radius:14px;box-shadow:0 30px 70px rgba(36,27,18,.25);padding:128px 50px 0 110px;background-image:linear-gradient(90deg,transparent 84px,#F2B8A6 84px 88px,transparent 88px),repeating-linear-gradient(transparent 0 124px,#D5E0EC 124px 128px);transform-origin:50% 60%}
+.pad:before{content:'';position:absolute;left:0;right:0;top:0;height:70px;background:var(--ink);border-radius:14px 14px 0 0}
+.pad h4{position:absolute;left:110px;top:76px;font-family:'Albert Sans';font-size:26px;letter-spacing:.2em;font-weight:800;color:var(--ink-soft)}
+.ln{height:128px;font-family:'Fraunces';font-style:italic;font-weight:600;font-size:58px;line-height:128px;color:#33456B;white-space:nowrap;opacity:0;position:relative}
+.ln s{color:#9aa3b5;text-decoration-thickness:5px}
+.ln u{text-decoration:none;color:var(--clay);font-weight:700}
+/* s4 split */
+#top{position:absolute;left:0;right:0;top:0;overflow:hidden;background:var(--ink)}
+#bot{position:absolute;left:0;right:0;height:1920px;background:var(--sand)}
+#top .lbl{position:absolute;left:90px;top:200px;display:flex;align-items:center;gap:26px;color:#E9DCCB;font-family:'Fraunces';font-weight:700;font-size:58px}
+#top .chip{background:#F2A27F;color:var(--ink)}
+.mini{position:absolute;left:90px;right:90px;top:330px;opacity:.6;font-family:'Fraunces';font-style:italic;font-weight:600;font-size:46px;line-height:1.5;color:#E9DCCB}
+.mini s{color:#8d7f6e}
+#bot .lbl{position:absolute;left:90px;top:44px;display:flex;align-items:center;gap:26px;color:var(--ink);font-family:'Fraunces';font-weight:700;font-size:58px}
+#bot .chip{background:var(--green);color:#fff}
+.ej{position:absolute;right:90px;top:150px;font-size:22px;letter-spacing:.14em;font-weight:800;color:var(--ink-soft)}
+.inv{position:absolute;left:90px;right:90px;top:190px;padding:26px 36px 14px}
+.inv h5{display:flex;justify-content:space-between;align-items:baseline;font-family:'Fraunces';font-size:46px;font-weight:700}
+.inv h5 small{font-family:'Albert Sans';font-size:22px;font-weight:700;color:var(--green)}
+.row{display:flex;align-items:center;gap:22px;padding:25px 0;border-bottom:2px solid #F1E8D8;font-size:40px;font-weight:700;opacity:0}
+.row:last-child{border:none}
+.row span{width:250px;flex:none}
+.row i{flex:1;height:18px;border-radius:9px;background:#F1E8D8;position:relative;overflow:hidden}
+.row i b{position:absolute;left:0;top:0;bottom:0;border-radius:9px;background:var(--green)}
+.row em{font-style:normal;font-weight:800;width:190px;text-align:right;flex:none}
+.mer{position:absolute;left:90px;top:780px;background:var(--ink);color:#fff;border-radius:999px;padding:20px 36px;font-size:36px;font-weight:700;opacity:0}
+.mer b{color:var(--sand);font-family:'Fraunces';font-size:46px;margin-left:10px}
+.fin{position:absolute;left:90px;right:90px;top:960px;font-family:'Fraunces';font-weight:700;font-size:118px;line-height:1;letter-spacing:-.03em;color:var(--ink)}
+.fin em{color:var(--clay);font-style:italic}
+/* cierre */
+.sm{position:absolute;left:90px;right:90px;top:1180px;font-size:52px;font-weight:600;color:#E9DCCB}
+.wmk{position:absolute;left:0;right:0;top:420px;text-align:center;font-size:92px;color:#fff}
+.wmk .wm i{background:#fff;color:var(--clay)}
+.cta{position:absolute;left:50%;top:1060px;transform:translateX(-50%);background:#fff;color:var(--clay2);border-radius:999px;padding:34px 60px;font-weight:800;font-size:54px;white-space:nowrap}
+.lugares{position:absolute;left:0;right:0;top:1250px;text-align:center;color:#fff;font-size:40px;font-weight:600}
+.dir{position:absolute;left:0;right:0;top:1330px;text-align:center;color:#FFE9DE;font-size:34px}
+</style></head><body>
+<div id="stage">
+  <div class="scene" id="s1"><div class="big" style="top:660px;font-size:134px;color:#fff"><span>Tu inventario</span><span style="color:#F2A27F"><em>en libreta</em></span><span style="font-size:120px">se ve así:</span></div></div>
+  <div class="scene" id="s2">
+    <div class="hd"><span class="chip" style="background:var(--ink);color:#fff">ANTES</span><span class="cnt">Dudas: <b id="n">0</b></span></div>
+    <div class="pad" id="pad"><h4>INVENTARIO</h4>
+      <div class="ln"><s>Harina 12 kg</s> <u>¿8?</u></div>
+      <div class="ln">Mantequilla 3… <u>¿o 2?</u></div>
+      <div class="ln">Huevo: <u>¿cuántos quedan?</u></div>
+      <div class="ln"><s>Azúcar 5 kg</s> <u>¿comprar?</u></div>
+      <div class="ln">Levadura: <u>¿ya no hay?</u></div>
+      <div class="ln">Cajas para pastel <u>???</u></div>
+      <div class="ln"><s>Lo que se tiró:</s> <u>ni idea</u></div>
+    </div>
+  </div>
+  <div class="scene" id="s3"><div class="big" style="top:680px;font-size:180px;color:#fff"><span>Ahora,</span><span>en tu</span><span style="color:var(--sand)"><em>panel:</em></span></div></div>
+  <div class="scene" id="s4">
+    <div id="bot">
+      <div class="lbl"><span class="chip">DESPUÉS</span><span>en tu panel</span></div>
+      <div class="ej">EJEMPLO</div>
+      <div class="inv card" id="inv"><h5>Inventario<small>Actualizado hoy</small></h5>
+        <div class="row"><span>Harina</span><i><b data-w="66"></b></i><em>8 kg</em></div>
+        <div class="row"><span>Mantequilla</span><i><b data-w="25"></b></i><em>2 kg</em></div>
+        <div class="row"><span>Huevo</span><i><b data-w="75"></b></i><em>45 pzas</em></div>
+        <div class="row"><span>Azúcar</span><i><b data-w="50"></b></i><em>5 kg</em></div>
+      </div>
+      <div class="mer" id="mer">Merma de la semana<b>$130</b></div>
+      <div class="fin" id="fin">Todo a la vista.<br><em>Sin adivinar.</em></div>
+    </div>
+    <div id="top">
+      <div class="lbl"><span class="chip">ANTES</span><span>7 dudas</span></div>
+      <div class="mini"><s>Harina 12 kg</s> ¿8?<br>Mantequilla 3… ¿o 2?<br>Huevo: ¿cuántos quedan?<br><s>Azúcar 5 kg</s> ¿comprar?<br>Levadura: ¿ya no hay?</div>
+    </div>
+  </div>
+  <div class="scene" id="s5"><div class="big" style="top:640px;font-size:150px;color:#fff"><span>Sabes qué</span><span>tienes.</span><span style="color:#F2A27F"><em>Y qué falta.</em></span></div></div>
+  <div class="scene" id="s6"><div class="big" style="top:600px;font-size:220px;color:#fff"><span>1 mes</span><span style="color:var(--sand)"><em>gratis</em></span><span style="font-size:110px;color:#CFE6D4;margin-top:30px">sin tarjeta</span></div></div>
+  <div class="scene" id="s7">
+    <div class="wmk" id="wmk"><span class="wm"><i>G</i><b>Guia</b><span>Comida</span></span></div>
+    <div class="big" style="top:700px;font-size:110px;color:#fff;text-align:center"><span>Ordena tu cocina</span><span><em style="color:var(--sand)">este enero</em></span></div>
+    <div class="cta" id="cta">Link en el perfil</div>
+    <div class="lugares" id="lug">Solo 100 lugares</div>
+    <div class="dir" id="dir">guiacomida.com/bienvenida2026</div>
+  </div>
+</div>
+<script src="reel_gc.js"></script>
+<script>
+// 105 BPM: b = un tiempo (~0.57 s)
+const b=60/105;
+window.T = window.T || [0,4*b,16*b,20*b,34*b,38*b,42*b,50*b];
+const BG=['#241B12','#FBF6EE','#C75D38','#FBF1DC','#241B12','#3C6B47','#C75D38'];
+function words(id,lt,step){[...document.querySelectorAll('#'+id+' .big span')].forEach((s,j)=>slam(s,lt-j*step))}
+function anim(t,T){
+  const L=i=>t-T[i];
+  words('s1',L(0),b);
+  {const lt=L(1);let n=0;[...document.querySelectorAll('#pad .ln')].forEach((m,j)=>{const k=lt-0.3-j*b*1.5;
+     if(k>0)n++;m.style.opacity=clamp(k/0.12);m.style.transform=`translateX(${(1-ease(k/0.25))*-40}px) rotate(${(j%2?1:-1)*1.2}deg)`});
+   $('n').textContent=n;$('n').style.color=n>4?'#C75D38':'#241B12';
+   $('pad').style.transform=`rotate(${-2+Math.sin(lt*2.2)*0.8}deg) scale(${1+0.03*ease(lt/6.5)})`;}
+  words('s3',L(2),b);
+  {const lt=L(3);const end=T[4]-T[3];
+   let y=1920-(1920-800)*ease(lt/0.6); const k2=ease((lt-(end-4.5*b))/0.6); y=y-(800-330)*k2;
+   $('top').style.height=y+'px';$('bot').style.top=y+'px';
+   rise($('inv'),lt-0.8,60,0.4);
+   document.querySelectorAll('#inv .row').forEach((r,j)=>{const k=lt-1.2-j*0.45;rise(r,k,24,0.3);const bar=r.querySelector('b');bar.style.width=(bar.dataset.w*ease(k/0.6))+'%'});
+   pop($('mer'),lt-3.5,0.4);if(lt>4.0)$('mer').style.transform=`scale(${1+0.04*Math.sin((lt-4.0)*6)})`;
+   rise($('fin'),lt-(end-4.5*b)-0.4,60,0.4);}
+  words('s5',L(4),b);
+  words('s6',L(5),b);
+  {const lt=L(6);pop($('wmk'),lt,0.5);words('s7',lt-0.5,b);
+   $('cta').style.opacity=clamp((lt-1.6)/0.15);$('cta').style.transform=`translateX(-50%) scale(${(0.6+0.4*back((lt-1.6)/0.45))*(1+0.035*Math.sin(lt*7))})`;
+   rise($('lug'),lt-2.0,30,0.3);rise($('dir'),lt-2.3,30,0.3);}
+}
+render(0);
+</script></body></html>

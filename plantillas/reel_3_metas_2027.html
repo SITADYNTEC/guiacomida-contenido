@@ -1,0 +1,140 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
+<style>
+/* R7 · Top 3 con voz Liza y subtítulos: "3 metas para tu negocio de comida en 2027" · S5 2027-01-04 */
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--ink)}
+.scene{position:absolute;inset:0;opacity:0}
+.h{position:absolute;left:90px;right:90px;top:250px;font-family:'Fraunces';font-weight:700;letter-spacing:-.03em;line-height:1;font-size:104px}
+.h em{font-style:italic}
+.k{font-family:'Albert Sans';font-size:28px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:26px;display:block}
+.num{position:absolute;left:90px;top:220px;width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-weight:700;font-size:100px}
+.hn{top:410px;font-size:112px}
+#subs{position:absolute;left:60px;right:60px;top:1440px;text-align:center;font-family:'Albert Sans';font-weight:800;font-size:58px;line-height:1.5;z-index:9;opacity:0}
+#subs span{background:#241B12;color:#fff;padding:6px 14px;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+#subs span.on{background:#fff;color:var(--ink)}
+.ej{position:absolute;right:90px;top:270px;background:var(--ink);color:#fff;border-radius:999px;padding:10px 24px;font-size:24px;font-weight:800;letter-spacing:.14em}
+/* s1 */
+.tres{position:absolute;left:80px;top:560px;font-family:'Fraunces';font-weight:700;font-size:520px;line-height:.8;color:#F2A27F;letter-spacing:-.04em}
+.metas{position:absolute;left:420px;top:700px;font-family:'Fraunces';font-style:italic;font-weight:700;font-size:190px;color:#fff}
+.yr{position:absolute;left:90px;top:1060px;background:var(--sand);color:var(--ink);border-radius:999px;padding:14px 48px;font-family:'Fraunces';font-weight:700;font-size:120px;letter-spacing:-.02em}
+/* s2 costo */
+.rec{position:absolute;left:90px;right:90px;top:700px;padding:30px 44px 20px}
+.rec h5{font-family:'Fraunces';font-size:50px;font-weight:700;margin-bottom:8px}
+.ln{display:flex;justify-content:space-between;align-items:center;font-size:46px;padding:26px 0;border-bottom:2px solid #F1E8D8;font-weight:600;opacity:0}
+.ln:last-child{border:none}.ln b{font-weight:800}
+.ln.g{font-weight:800}.ln.g b{font-family:'Fraunces';font-size:78px;color:var(--green)}
+.tag{position:absolute;right:70px;top:1230px;background:var(--clay);color:#fff;border-radius:999px;padding:24px 42px;font-weight:800;font-size:48px;opacity:0}
+/* s3 merma */
+.mer{position:absolute;left:90px;right:90px;top:690px;background:var(--cream);color:var(--ink);border-radius:30px;padding:28px 40px 14px}
+.mer h5{display:flex;justify-content:space-between;align-items:baseline;font-family:'Fraunces';font-size:46px;font-weight:700}
+.mer h5 small{font-family:'Albert Sans';font-size:22px;font-weight:800;letter-spacing:.14em;color:var(--ink-soft)}
+.mr{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:2px solid #F1E8D8;font-size:42px;font-weight:700;opacity:0}
+.mr:last-child{border:none}
+.mr small{display:block;font-size:27px;font-weight:500;color:var(--ink-soft);margin-top:4px}
+.mr b{font-family:'Fraunces';font-size:54px;color:var(--clay2)}
+.buy{position:absolute;left:90px;top:1180px;background:var(--sand);color:var(--ink);border-radius:26px;padding:26px 36px;font-size:44px;font-weight:800;opacity:0;transform-origin:left center}
+.buy:before{content:'✓';display:inline-flex;width:54px;height:54px;border-radius:50%;background:var(--green);color:#fff;align-items:center;justify-content:center;font-size:32px;margin-right:18px;vertical-align:middle}
+/* s4 vitrina */
+.phone{position:absolute;left:90px;top:700px;width:420px;height:690px;background:#1b140d;border-radius:54px;padding:14px;box-shadow:0 40px 80px rgba(36,27,18,.30)}
+.scr{background:#fff;border-radius:42px;height:100%;overflow:hidden;position:relative}
+.cover{height:150px;background-image:url(assets/ia/s1_pan_editorial.png);background-size:cover;background-position:center}
+.bz{padding:18px 20px 0}
+.bz b{font-family:'Fraunces';font-size:28px;display:block}
+.bz small{font-size:16px;color:var(--ink-soft);font-weight:700;letter-spacing:.1em}
+.pr{display:flex;align-items:center;gap:12px;background:var(--cream);border-radius:16px;padding:10px;margin-top:12px}
+.pr i{width:64px;height:64px;border-radius:10px;flex:none;background-image:url(assets/ia/s1_pan_editorial.png);background-size:400px 225px}
+.pr div{flex:1;font-size:18px;font-weight:600}.pr em{font-style:normal;font-weight:800;font-size:20px}
+.wabar{position:absolute;left:18px;right:18px;bottom:20px;background:var(--wa);color:#073B1E;border-radius:999px;text-align:center;padding:15px;font-weight:800;font-size:20px}
+.chk{position:absolute;left:560px;right:60px;background:#fff;border-radius:26px;padding:24px 28px;font-size:38px;font-weight:700;display:flex;align-items:center;gap:18px;box-shadow:0 14px 30px rgba(36,27,18,.14);opacity:0}
+.chk:before{content:'✓';flex:none;width:52px;height:52px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:32px}
+.order{position:absolute;left:560px;right:60px;top:1130px;background:#DCF8C6;color:var(--ink);border-radius:30px 30px 30px 8px;padding:24px 28px;font-size:32px;font-weight:600;line-height:1.25;transform-origin:left bottom;opacity:0;box-shadow:0 14px 30px rgba(36,27,18,.14)}
+.order small{display:block;font-size:20px;font-weight:800;letter-spacing:.12em;color:var(--green);margin-bottom:8px}
+/* s5 / s6 */
+.big{position:absolute;left:0;right:0;text-align:center;font-family:'Fraunces';font-weight:700;letter-spacing:-.03em;color:#fff}
+.big em{font-style:italic;color:var(--sand)}
+.wmk{position:absolute;left:0;right:0;top:330px;text-align:center;font-size:96px;color:#fff}
+.cta{position:absolute;left:50%;top:1000px;transform:translateX(-50%);background:var(--clay);color:#fff;border-radius:999px;padding:34px 60px;font-weight:800;font-size:56px;white-space:nowrap}
+.dir{position:absolute;left:0;right:0;top:1180px;text-align:center;color:#E9DCCB;font-size:38px;font-weight:600}
+</style></head><body>
+<div id="stage">
+  <div class="scene" id="s1">
+    <div class="h" id="h1" style="color:#fff;font-size:84px"><span class="k" style="color:#F2A27F">Arranca el año</span>Para tu negocio de comida</div>
+    <div class="tres" id="tres">3</div><div class="metas" id="metas">metas</div>
+    <div class="yr" id="yr">2027</div>
+  </div>
+  <div class="scene" id="s2">
+    <div class="num" id="n2" style="background:var(--clay);color:#fff">1</div><div class="ej">EJEMPLO</div>
+    <div class="h hn" id="h2" style="color:var(--ink);font-size:104px">Saber cuánto <em style="color:var(--clay)">le ganas</em></div>
+    <div class="rec card" id="rec"><h5>Pastel de chocolate</h5>
+      <div class="ln"><span>Te cuesta hacerlo</span><b>$210</b></div>
+      <div class="ln"><span>Lo vendes en</span><b>$380</b></div>
+      <div class="ln g"><span>Le ganas</span><b id="gan">$0</b></div>
+    </div>
+    <div class="tag" id="tag">Sin adivinar</div>
+  </div>
+  <div class="scene" id="s3">
+    <div class="num" id="n3" style="background:var(--sand);color:var(--green)">2</div>
+    <div class="h hn" id="h3" style="color:#fff">Tirar <em style="color:var(--sand)">menos</em></div>
+    <div class="mer" id="mer" style="top:600px"><h5>Merma de hoy<small>EJEMPLO</small></h5>
+      <div class="mr"><div>6 conchas<small>No se vendieron</small></div><b>$54</b></div>
+      <div class="mr"><div>2 hogazas<small>Se quemaron</small></div><b>$76</b></div>
+    </div>
+    <div class="buy" id="buy" style="top:1130px">Compra justo lo que necesitas</div>
+  </div>
+  <div class="scene" id="s4">
+    <div class="num" id="n4" style="background:var(--wa);color:#073B1E">3</div>
+    <div class="h hn" id="h4" style="color:var(--ink);font-size:92px">Que te pidan <em style="color:var(--clay)">sin tanto mensaje</em></div>
+    <div class="phone" id="ph4"><div class="scr"><div class="cover"></div>
+      <div class="bz"><small>EJEMPLO · FOTOS ILUSTRATIVAS</small><b>Panadería La Espiga</b>
+        <div class="pr"><i style="background-position:-86px -92px"></i><div>Hogaza de masa madre</div><em>$95</em></div>
+        <div class="pr"><i style="background-position:-200px -118px"></i><div>Conchas (6)</div><em>$90</em></div>
+        <div class="pr"><i style="background-position:-255px -90px"></i><div>Concha de chocolate</div><em>$18</em></div>
+      </div><div class="wabar">Pedir por WhatsApp</div></div></div>
+    <div class="chk" style="top:720px">Menú</div>
+    <div class="chk" style="top:850px">Fotos</div>
+    <div class="chk" style="top:980px">Precios</div>
+    <div class="order" id="ord"><small>NUEVO PEDIDO</small>Hola, quiero 1 hogaza y 6 conchas.</div>
+  </div>
+  <div class="scene" id="s5">
+    <div id="g"><div class="big" id="g1" style="top:520px;font-size:210px;line-height:.95">1 mes<br><em>gratis</em></div>
+    <div class="big" id="g2" style="top:970px;font-size:90px;color:#FFE9DE">sin tarjeta</div></div>
+    <div class="big" id="g3" style="top:1150px;font-size:76px;opacity:0">Solo <em id="cnt">0</em> lugares</div>
+  </div>
+  <div class="scene" id="s6">
+    <div class="wmk" id="wmk"><span class="wm"><i>G</i><b>Guia</b><span>Comida</span></span></div>
+    <div class="big" id="c1" style="top:620px;font-size:120px;line-height:1">Empieza tu 2027<br><em>en orden</em></div>
+    <div class="cta" id="cta">Link en el perfil</div>
+    <div class="dir" id="dir">guiacomida.com/bienvenida2026</div>
+  </div>
+  <div id="subs"></div>
+</div>
+<script src="reel_gc.js"></script>
+<script>
+window.T = window.T || [0,3.95,11.05,16.55,24.1,29.05,31.9];
+const BG=['#241B12','#FBF1DC','#3C6B47','#FBF6EE','#C75D38','#241B12'];
+window.W = [["Tres", 0.15, 0.39], ["metas", 0.47, 0.79], ["para", 0.87, 0.95], ["tu", 1.03, 1.11], ["negocio", 1.19, 1.51], ["de", 1.55, 1.59], ["comida", 1.67, 2.07], ["en", 2.15, 2.23], ["2027…", 2.31, 3.91], ["Uno:", 4.03, 4.63], ["saber", 4.71, 4.95], ["cuánto", 5.11, 5.43], ["le", 5.47, 5.51], ["ganas", 5.59, 5.91], ["a", 5.95, 5.99], ["cada", 6.15, 6.31], ["receta.", 6.39, 6.95], ["Con", 7.35, 7.43], ["tus", 7.51, 7.59], ["costos", 7.67, 7.99], ["claros,", 8.07, 8.63], ["pones", 8.71, 8.87], ["tu", 8.95, 8.99], ["precio", 9.03, 9.43], ["sin", 9.59, 9.75], ["adivinar…", 9.83, 10.95], ["Dos:", 11.11, 11.75], ["tirar", 11.79, 12.07], ["menos.", 12.23, 12.71], ["Anota", 13.11, 13.43], ["tu", 13.51, 13.59], ["merma", 13.67, 13.99], ["y", 14.07, 14.15], ["compra", 14.23, 14.55], ["justo", 14.71, 15.03], ["lo", 15.11, 15.15], ["que", 15.19, 15.27], ["necesitas…", 15.35, 16.55], ["Tres:", 16.59, 17.27], ["que", 17.31, 17.35], ["te", 17.43, 17.51], ["pidan", 17.67, 17.91], ["sin", 17.99, 18.23], ["tanto", 18.31, 18.55], ["mensaje.", 18.83, 19.51], ["Tu", 19.55, 19.59], ["vitrina", 19.63, 19.99], ["con", 20.07, 20.23], ["menú,", 20.35, 20.87], ["fotos", 20.91, 21.27], ["y", 21.32, 21.38], ["precios,", 21.43, 21.99], ["y", 22.04, 22.1], ["pedidos", 22.15, 22.47], ["directo", 22.55, 22.98], ["a", 23.0, 23.03], ["tu", 23.11, 23.15], ["WhatsApp…", 23.19, 24.07], ["Empieza", 24.15, 24.47], ["con", 24.55, 24.63], ["un", 24.67, 24.71], ["mes", 24.79, 24.95], ["gratis", 25.15, 25.35], ["en", 25.39, 25.43], ["GuiaComida,", 25.51, 26.31], ["sin", 26.39, 26.55], ["tarjeta.", 26.63, 27.43], ["Son", 27.51, 27.59], ["solo", 27.67, 27.83], ["cien", 27.99, 28.15], ["lugares.", 28.23, 29.03], ["Entra", 29.11, 29.27], ["al", 29.31, 29.35], ["link", 29.43, 29.59], ["del", 29.67, 29.75], ["perfil.", 29.95, 30.39]];
+function head(n,h,lt){pop($(n),lt,0.4);rise($(h),lt-0.15,50,0.4)}
+function anim(t,T){
+  const L=i=>t-T[i];
+  {const lt=L(0);rise($('h1'),lt,60,0.4);slam($('tres'),lt-0.15);rise($('metas'),lt-0.4,40,0.3);
+   $('tres').style.transform+=` rotate(${-5+5*ease((lt-0.15)/0.5)}deg)`;
+   pop($('yr'),lt-2.3,0.4);$('yr').style.transform+=` rotate(${-3+Math.sin(lt*2)*1}deg)`;
+   $('metas').style.transform+=` scale(${1+0.04*ease(lt/3.9)})`;}
+  {const lt=L(1);head('n2','h2',lt);rise($('rec'),lt-0.5,50,0.4);
+   const ls=document.querySelectorAll('#s2 .ln');rise(ls[0],lt-1.6,30,0.3);rise(ls[1],lt-2.3,30,0.3);rise(ls[2],lt-3.4,30,0.3);
+   $('gan').textContent='$'+Math.round(170*ease((lt-3.5)/0.9));
+   if(lt>4.4)ls[2].style.transform=`scale(${1+0.02*Math.sin((lt-4.4)*6)})`;
+   pop($('tag'),lt-5.6,0.4);if(lt>6)$('tag').style.transform=`rotate(-3deg) scale(${1+0.04*Math.sin((lt-6)*7)})`;}
+  {const lt=L(2);head('n3','h3',lt);rise($('mer'),lt-1.0,60,0.4);
+   document.querySelectorAll('#s3 .mr').forEach((r,j)=>rise(r,lt-1.9-j*0.45,30,0.3));
+   pop($('buy'),lt-3.1,0.4);if(lt>3.6)$('buy').style.transform=`scale(${1+0.03*Math.sin((lt-3.6)*6)})`;}
+  {const lt=L(3);head('n4','h4',lt);$('ph4').style.opacity=clamp((lt-1.1)/0.1);$("ph4").style.transform=`translateY(${(1-back((lt-1.1)/0.6))*700}px) rotate(${-3+Math.sin(lt*1.5)*0.8}deg)`;
+   [3.75,4.3,4.85].forEach((s,j)=>pop(document.querySelectorAll('#s4 .chk')[j],lt-s,0.35));
+   pop($('ord'),lt-5.6,0.4);if(lt>6.1)$('ord').style.transform=`scale(${1+0.03*Math.sin((lt-6.1)*6)})`;}
+  {const lt=L(4);slam($('g1'),lt-0.5);rise($('g2'),lt-2.2,30,0.3);
+   const k=ease((lt-3.3)/0.4);$('g').style.transform=`translateY(${-70*k}px)`;
+   rise($('g3'),lt-3.3,40,0.3);$('cnt').textContent=Math.round(100*ease((lt-3.4)/0.8));}
+  {const lt=L(5);pop($('wmk'),lt,0.5);rise($('c1'),lt-0.2,50,0.4);
+   $('cta').style.opacity=clamp((lt-0.6)/0.15);$('cta').style.transform=`translateX(-50%) scale(${(0.6+0.4*back((lt-0.6)/0.45))*(1+0.035*Math.sin(lt*7))})`;rise($('dir'),lt-1.0,30,0.3);}
+}
+render(0);
+</script></body></html>
